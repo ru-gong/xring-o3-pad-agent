@@ -1,0 +1,35 @@
+# Merge this one server into a dedicated Hermes profile. Paths are placeholders.
+mcp_servers:
+  yingtian-bridge:
+    command: /data/data/com.termux/files/usr/bin/python3
+    args:
+      - -I
+      - -B
+      - /data/data/com.termux/files/home/yingtian/bridge_stdio.py
+      - --local-catalog
+      - --pair
+      - /data/data/com.termux/files/home/.hermes/secrets/yingtian
+    timeout: 130
+    connect_timeout: 15
+    supports_parallel_tool_calls: false
+
+# Only for the isolated lab. Merge with existing settings. Never apply this to the daily profile.
+platform_toolsets:
+  cli:
+    - yingtian-bridge
+agent:
+  coding_context: "off"
+  disabled_toolsets:
+    - project
+    - terminal
+    - file
+    - code_execution
+    - delegation
+    - browser
+    - browser-use
+    - web
+    - cronjob
+    - session_search
+    - memory
+    - skills
+    - connections

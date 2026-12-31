@@ -1,0 +1,423 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 1480" width="1520" height="1480" style="font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, sans-serif;">
+  <defs>
+    <!-- Background dot pattern -->
+    <pattern id="dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#CBD5E1" opacity="0.55"/>
+    </pattern>
+
+    <!-- Soft card shadow -->
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+
+    <!-- Arrowheads -->
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284C7"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1520" height="1480" fill="#F8FAFC"/>
+  <rect width="1520" height="1480" fill="url(#dots)"/>
+
+  <!-- ==================== TOP HEADER BANNER ==================== -->
+  <rect x="28" y="18" width="1464" height="88" rx="14" fill="#0F172A" filter="url(#shadow)"/>
+  <text x="52" y="52" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="0.3">玄戒 O3 随身自进化 AI 计算机 × YingtianBridge 零信任连接器 · 全景架构</text>
+  <text x="52" y="82" font-size="12.6" font-weight="500" fill="#94A3B8">免 Root 平板端侧常驻自进化（C/Java 现场造驱动 + 后台 3K 虚拟屏） ⇄ 内嵌 WG + mTLS 1.3 直连桌面代码仓、只读 MCP 与生物审批</text>
+
+  <!-- Header Right Badges -->
+  <rect x="938" y="30" width="122" height="26" rx="13" fill="#065F46" stroke="#10B981" stroke-width="1"/>
+  <text x="999" y="47" font-size="11.8" font-weight="700" fill="#A7F3D0" text-anchor="middle">单屏省 68% Token</text>
+
+  <rect x="1068" y="30" width="126" height="26" rx="13" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1"/>
+  <text x="1131" y="47" font-size="11.8" font-weight="700" fill="#BFDBFE" text-anchor="middle">3K 虚拟屏真并发</text>
+
+  <rect x="1202" y="30" width="134" height="26" rx="13" fill="#134E4A" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="1269" y="47" font-size="11.8" font-weight="700" fill="#99F6E4" text-anchor="middle">内嵌 WG + mTLS 1.3</text>
+
+  <rect x="1344" y="30" width="126" height="26" rx="13" fill="#581C87" stroke="#C084FC" stroke-width="1"/>
+  <text x="1407" y="47" font-size="11.8" font-weight="700" fill="#E9D5FF" text-anchor="middle">提案与拍板分离</text>
+
+  <text x="1470" y="83" font-size="12" font-weight="600" fill="#CBD5E1" text-anchor="end">Xiaomi Pad 9 Pro Max (玄戒 O3 十核 Arm C1 · 16GB) × macOS Gateway v1.1</text>
+
+  <!-- ==================== UPPER HALF: TABLET SELF-EVOLVING SYSTEM ==================== -->
+  <rect x="28" y="122" width="1464" height="550" rx="16" fill="#FFFFFF" fill-opacity="0.76" stroke="#64748B" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="48" y="111" width="452" height="22" rx="6" fill="#1E293B"/>
+  <text x="274" y="126" font-size="12" font-weight="700" fill="#F8FAFC" text-anchor="middle">📱 端侧闭环：玄戒 O3 平板（澎湃 OS 4 / Android 17 · 免 Root 双权限域）</text>
+
+  <!-- ZONE 1: BRAIN, DUAL SIDECAR & SELF-EVOLUTION -->
+  <rect x="46" y="144" width="412" height="476" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
+  <text x="64" y="169" font-size="15" font-weight="800" fill="#1E3A8A">① 常驻大脑与自进化层</text>
+  <rect x="308" y="152" width="136" height="22" rx="6" fill="#DBEAFE"/>
+  <text x="376" y="167" font-size="11.3" font-weight="700" fill="#1D4ED8" text-anchor="middle">Termux Linux 用户态</text>
+
+  <!-- Box 1A -->
+  <rect x="62" y="184" width="380" height="112" rx="10" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.6" filter="url(#shadow)"/>
+  <rect x="62" y="184" width="6" height="112" rx="3" fill="#2563EB"/>
+  <text x="80" y="209" font-size="14.2" font-weight="800" fill="#0F172A">💬 多端交互入口 &amp; C′ 双隔离侧车</text>
+  <text x="80" y="232" font-size="12.2" fill="#334155">• 原生 Pad Chat 客户端 + 中文增强 Web 面板 (:9119)</text>
+  <text x="80" y="252" font-size="12.2" fill="#334155">• <tspan font-weight="700" fill="#1D4ED8">:8787 日常纯净对话</tspan> 与 <tspan font-weight="700" fill="#0284C7">:8788 桌面桥接专道</tspan> 物理隔离</text>
+  <text x="80" y="272" font-size="12.2" fill="#334155">• hermes-gw 7×24h 定时网关 + 多会话 SQLite 持久记忆</text>
+  <text x="80" y="289" font-size="11.1" font-weight="700" fill="#2563EB">★ 日常闲聊零桌面权限暴露，跨端工作台按需显式接入</text>
+
+  <!-- Arrow 1A -> 1B -->
+  <line x1="252" y1="296" x2="252" y2="322" stroke="#2563EB" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <rect x="148" y="300" width="208" height="18" rx="9" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+  <text x="252" y="313" font-size="10.8" font-weight="700" fill="#1E40AF" text-anchor="middle">自然语言指令 / 定时唤醒 / 跨端任务</text>
+
+  <!-- Box 1B -->
+  <rect x="62" y="326" width="380" height="114" rx="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="62" y="326" width="6" height="114" rx="3" fill="#1D4ED8"/>
+  <text x="80" y="351" font-size="14.5" font-weight="800" fill="#0F172A">🧠 Hermes Agent 核心规划大脑</text>
+  <text x="80" y="373" font-size="12.2" fill="#334155">• 多步闭环状态机：看屏 / 查桌面资产 → 决策 → 验 Hash</text>
+  <text x="80" y="393" font-size="12.2" fill="#334155">• 跨会话长期记忆库 + 连续 3 步画面不变自动切换策略</text>
+  <text x="80" y="413" font-size="12.2" fill="#334155">• 统一调度本机控屏技能 (pad-control) 与桌面网关 (ytb-lab)</text>
+  <text x="80" y="431" font-size="11.2" font-weight="700" fill="#1D4ED8">⚡ 深度推理规划，拒绝盲目重复点击与越权猜测</text>
+
+  <!-- Arrow 1B <-> 1C -->
+  <line x1="252" y1="444" x2="252" y2="468" stroke="#059669" stroke-width="2.4" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+  <rect x="144" y="447" width="216" height="18" rx="9" fill="#D1FAE5" stroke="#6EE7B7" stroke-width="1"/>
+  <text x="252" y="460" font-size="10.8" font-weight="700" fill="#065F46" text-anchor="middle">遇系统阻碍 → 现场写代码热编译升级</text>
+
+  <!-- Box 1C -->
+  <rect x="62" y="472" width="380" height="136" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="62" y="472" width="6" height="136" rx="3" fill="#059669"/>
+  <text x="80" y="497" font-size="14.2" font-weight="800" fill="#064E3B">🧬 现场造工具自进化引擎 (杀手锏)</text>
+  <text x="80" y="519" font-size="12.2" fill="#065F46">• 平板本机内置 <tspan font-weight="700">clang (C)</tspan> 与 <tspan font-weight="700">javac + d8 (DEX)</tspan> 编译链</text>
+  <text x="80" y="539" font-size="12.2" fill="#065F46">• 探查 dumpsys / logcat → 当场写底层驱动本机编译挂载</text>
+  <text x="80" y="559" font-size="12.2" fill="#065F46">• Curator 自动将破壁原理与红线归档为 Markdown 技能书</text>
+  <rect x="78" y="574" width="348" height="22" rx="6" fill="#A7F3D0"/>
+  <text x="252" y="589" font-size="11.3" font-weight="800" fill="#064E3B" text-anchor="middle">已自主演化 20+ 版 · 今天踩过的坑明天永久免疫</text>
+
+  <!-- ARROWS ZONE 1 <-> ZONE 2 -->
+  <path d="M 442 358 L 568 358" fill="none" stroke="#2563EB" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+  <rect x="456" y="333" width="102" height="20" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="507" y="347" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="middle">读屏 / 操控指令</text>
+
+  <path d="M 572 402 L 446 402" fill="none" stroke="#D97706" stroke-width="2.6" marker-end="url(#arr-amber)"/>
+  <rect x="451" y="409" width="112" height="33" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="507" y="423" font-size="10.6" font-weight="800" fill="#92400E" text-anchor="middle">6.8KB 紧凑控件树</text>
+  <text x="507" y="437" font-size="10.2" font-weight="700" fill="#B45309" text-anchor="middle">+ 本机 OCR 文字</text>
+
+  <!-- ZONE 2: HYBRID PERCEPTION & SELF-HEALING HUB -->
+  <rect x="556" y="144" width="396" height="476" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.8"/>
+  <text x="574" y="169" font-size="15" font-weight="800" fill="#92400E">② 混合感知与自愈中枢</text>
+  <rect x="794" y="152" width="144" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="866" y="167" font-size="11.2" font-weight="700" fill="#B45309" text-anchor="middle">pad_ctl + boot-hermes</text>
+
+  <!-- Box 2A -->
+  <rect x="572" y="184" width="364" height="138" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="572" y="184" width="6" height="138" rx="3" fill="#D97706"/>
+  <text x="590" y="209" font-size="14.2" font-weight="800" fill="#0F172A">👁️ 三级极速混合感知（快 · 省 · 准）</text>
+  <text x="590" y="232" font-size="12.1" fill="#334155">1. <tspan font-weight="700" fill="#B45309">紧凑树直读：</tspan>剔除布局空壳，21KB 压至 <tspan font-weight="700">6.8KB (-68%)</tspan></text>
+  <text x="590" y="253" font-size="12.1" fill="#334155">2. <tspan font-weight="700" fill="#059669">超级 App 破壁：</tspan>借系统无障碍白名单零遮挡提取真实节点</text>
+  <text x="590" y="274" font-size="12.1" fill="#334155">3. <tspan font-weight="700" fill="#2563EB">玄戒 O3 本机 RapidOCR：</tspan>小程序/图片气泡十核百毫秒抠字</text>
+  <text x="590" y="308" font-size="11.2" font-weight="700" fill="#D97706">★ 告别传统多模态方案“每步截 3K 大图传云端”的高延迟</text>
+
+  <!-- Box 2B -->
+  <rect x="572" y="334" width="364" height="122" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6" filter="url(#shadow)"/>
+  <rect x="572" y="334" width="6" height="122" rx="3" fill="#F59E0B"/>
+  <text x="590" y="359" font-size="14.2" font-weight="800" fill="#0F172A">🛡️ 拟人动作编排 &amp; 敏感界面熔断</text>
+  <text x="590" y="382" font-size="12.1" fill="#334155">• <tspan font-weight="700">防风控触控：</tspan>±6px 随机微抖动 + 拟人按压 + 剪贴板秒粘中文</text>
+  <text x="590" y="403" font-size="12.1" fill="#334155">• <tspan font-weight="700">DeepLink 跳步：</tspan>Intent 一步跳过开屏直达目标业务页面</text>
+  <rect x="588" y="420" width="332" height="22" rx="6" fill="#FEE2E2"/>
+  <text x="754" y="435" font-size="11.2" font-weight="800" fill="#991B1B" text-anchor="middle">🔒 遇支付 / 密码保护黑屏 (FLAG_SECURE) 立即停机交还本人</text>
+
+  <!-- Box 2C -->
+  <rect x="572" y="468" width="364" height="140" rx="10" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="572" y="468" width="6" height="140" rx="3" fill="#4F46E5"/>
+  <text x="590" y="493" font-size="14.2" font-weight="800" fill="#0F172A">🔄 零参数回环自愈 &amp; 免 Aurogon 冻结</text>
+  <text x="590" y="516" font-size="11.8" fill="#334155">• <tspan font-weight="700" fill="#4338CA">256 并发扫 127.0.0.1 + TLS 嗅探：</tspan>换网/重启 15s 找回 adbd</text>
+  <text x="590" y="537" font-size="11.8" fill="#334155">• <tspan font-weight="700">破除澎湃 Aurogon 断网：</tspan>常驻 WakeLock + netpolicy 白名单</text>
+  <text x="590" y="558" font-size="11.8" fill="#334155">• 侧车冷启动 /health 轮询自愈 + bashrc flock 幂等守护</text>
+  <rect x="588" y="574" width="332" height="22" rx="6" fill="#E0E7FF"/>
+  <text x="754" y="589" font-size="11.2" font-weight="800" fill="#3730A3" text-anchor="middle">彻底脱离局域网 IP 依赖 · 移动热点漫游 7×24h 不断连</text>
+
+  <!-- ARROWS ZONE 2 <-> ZONE 3 (127.0.0.1 TLS LOOPBACK) -->
+  <rect x="964" y="194" width="84" height="404" rx="10" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="1006" y="316" font-size="11.3" font-weight="800" fill="#3730A3" text-anchor="middle">127.0.0.1</text>
+  <text x="1006" y="332" font-size="10.8" font-weight="700" fill="#4F46E5" text-anchor="middle">本机 TLS</text>
+  <text x="1006" y="348" font-size="10.8" font-weight="700" fill="#4F46E5" text-anchor="middle">特权回环</text>
+
+  <path d="M 938 252 L 1072 252" fill="none" stroke="#7C3AED" stroke-width="2.5" marker-start="url(#arr-purple)" marker-end="url(#arr-purple)"/>
+  <rect x="954" y="223" width="104" height="21" rx="8" fill="#F3E8FF" stroke="#C084FC" stroke-width="1"/>
+  <text x="1006" y="238" font-size="10.6" font-weight="800" fill="#6B21A8" text-anchor="middle">按屏抓树 / 拿帧</text>
+
+  <path d="M 936 395 L 1072 395" fill="none" stroke="#7C3AED" stroke-width="2.5" marker-end="url(#arr-purple)"/>
+  <rect x="954" y="367" width="104" height="21" rx="8" fill="#F3E8FF" stroke="#C084FC" stroke-width="1"/>
+  <text x="1006" y="382" font-size="10.6" font-weight="800" fill="#6B21A8" text-anchor="middle">定向触控 / 解锁</text>
+
+  <path d="M 936 538 L 1072 538" fill="none" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#arr-indigo)"/>
+  <rect x="952" y="510" width="108" height="21" rx="8" fill="#E0E7FF" stroke="#818CF8" stroke-width="1"/>
+  <text x="1006" y="525" font-size="10.6" font-weight="800" fill="#3730A3" text-anchor="middle">幂等拉起守护</text>
+
+  <!-- ZONE 3: SHELL PRIVILEGED DAEMONS & HARDWARE -->
+  <rect x="1060" y="144" width="414" height="476" rx="14" fill="#FAF5FF" stroke="#D8B4FE" stroke-width="1.8"/>
+  <text x="1078" y="169" font-size="15" font-weight="800" fill="#581C87">③ 分身手脚与硬件层</text>
+  <rect x="1318" y="152" width="142" height="22" rx="6" fill="#F3E8FF"/>
+  <text x="1389" y="167" font-size="11.2" font-weight="700" fill="#6B21A8" text-anchor="middle">Shell 特权态 (UID 2000)</text>
+
+  <!-- Box 3A -->
+  <rect x="1076" y="184" width="382" height="138" rx="10" fill="#FFFFFF" stroke="#A855F7" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="1076" y="184" width="6" height="138" rx="3" fill="#7C3AED"/>
+  <text x="1094" y="209" font-size="14.2" font-weight="800" fill="#0F172A">🖥️ 后台 3K 虚拟分身屏 (vd.jar)</text>
+  <rect x="1364" y="192" width="84" height="20" rx="5" fill="#ECFDF5" stroke="#34D399" stroke-width="1"/>
+  <text x="1406" y="206" font-size="10.3" font-weight="800" fill="#065F46" text-anchor="middle">自写367行Java</text>
+  <text x="1094" y="232" font-size="12.1" fill="#334155">• <tspan font-weight="700" fill="#6B21A8">主屏归人，虚拟屏归 AI：</tspan>后台独立 2272×3408 屏并发跑 App</text>
+  <text x="1094" y="253" font-size="12.1" fill="#334155">• <tspan font-weight="700">破壁 Android 17：</tspan>零 SDK 纯反射建屏 + 独立线程按屏导树</text>
+  <text x="1094" y="274" font-size="12.1" fill="#334155">• 自带 ImageReader 内存帧截图，解决系统 screencap 失效</text>
+  <text x="1094" y="308" font-size="11.2" font-weight="700" fill="#7C3AED">★ 前台看剧/开会/聊天，后台静默代办，两屏互不抢焦点</text>
+
+  <!-- Box 3B -->
+  <rect x="1076" y="334" width="382" height="122" rx="10" fill="#FFFFFF" stroke="#A855F7" stroke-width="1.6" filter="url(#shadow)"/>
+  <rect x="1076" y="334" width="6" height="122" rx="3" fill="#9333EA"/>
+  <text x="1094" y="359" font-size="14.2" font-weight="800" fill="#0F172A">🌙 微光暗屏保活 &amp; 5.5s 拟人解锁</text>
+  <text x="1094" y="382" font-size="12.1" fill="#334155">• <tspan font-weight="700">暗屏不休眠：</tspan>0.0017 微光 + 亮屏锁，规避真息屏暂停虚拟屏</text>
+  <text x="1094" y="403" font-size="12.1" fill="#334155">• <tspan font-weight="700">破译锁屏树：</tspan>累加 SystemUI 父子偏移算键位，5.5s 拟人开锁</text>
+  <text x="1094" y="440" font-size="11.2" font-weight="700" fill="#059669">🔒 PIN 仅存本机 0600 隔离文件，单次未解开立即停机防惩罚</text>
+
+  <!-- Box 3C -->
+  <rect x="1076" y="468" width="382" height="140" rx="10" fill="#FFFFFF" stroke="#A855F7" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="1076" y="468" width="6" height="140" rx="3" fill="#6D28D9"/>
+  <text x="1094" y="493" font-size="14.2" font-weight="800" fill="#0F172A">⌨️ 实体键盘动态代理 (kb_proxy)</text>
+  <rect x="1372" y="476" width="76" height="20" rx="5" fill="#ECFDF5" stroke="#34D399" stroke-width="1"/>
+  <text x="1410" y="490" font-size="10.3" font-weight="800" fill="#065F46" text-anchor="middle">自写330行C</text>
+  <text x="1094" y="516" font-size="12.1" fill="#334155">• <tspan font-weight="700">防澎湃吞键：</tspan>事件监听亮屏重置拦截，透传 Win / Alt+Tab</text>
+  <text x="1094" y="537" font-size="12.1" fill="#334155">• <tspan font-weight="700" fill="#6D28D9">uinput 克隆键盘：</tspan>远控桌面在前台时毫秒级自动互换 Alt ↔ ⌘</text>
+  <text x="1094" y="558" font-size="12.1" fill="#334155">• 切回平板应用瞬间恢复原键位 + inotify 硬件级无痕打字</text>
+  <text x="1094" y="593" font-size="11.2" font-weight="700" fill="#6D28D9">★ 零改 Mac 本机修饰键设置，专为平板接键盘远控进化</text>
+
+  <!-- Pad Outbound Port Pill + Drop Arrow into Tunnel (Left of self-evolution loop, zero crossing!) -->
+  <rect x="52" y="635" width="184" height="25" rx="12.5" fill="#0284C7" filter="url(#shadow)"/>
+  <text x="144" y="652" font-size="11.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">🔌 :8788 桥接侧车 &amp; 生物签名</text>
+  <line x1="144" y1="662" x2="144" y2="703" stroke="#0284C7" stroke-width="2.8" marker-start="url(#arr-sky)" marker-end="url(#arr-sky)"/>
+
+  <!-- Pad Internal Self-Evolution Closed-Loop Arrow -->
+  <path d="M 268 608 L 268 639 Q 268 648 280 648 L 1255 648 Q 1267 648 1267 612" fill="none" stroke="#059669" stroke-width="2.6" stroke-dasharray="8 4" marker-end="url(#arr-green)"/>
+  <rect x="330" y="635" width="876" height="25" rx="12.5" fill="#065F46" filter="url(#shadow)"/>
+  <text x="768" y="652" font-size="11.8" font-weight="800" fill="#ECFDF5" text-anchor="middle">⚡ 端侧自进化闭环：遇系统限制 → 大脑探查隐藏接口写 C / Java 源码 → 本机编译 kb_proxy / vd.jar → 注入 Shell 特权层实时接管</text>
+
+  <!-- ==================== MIDDLE BRIDGE: ZERO-TRUST ENCRYPTED TUNNEL ==================== -->
+  <rect x="28" y="690" width="1464" height="96" rx="14" fill="#F0FDFA" stroke="#0D9488" stroke-width="2" filter="url(#shadow)"/>
+
+  <!-- Node M1: Pad WG + mTLS Client -->
+  <rect x="48" y="705" width="380" height="66" rx="10" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="48" y="705" width="6" height="66" rx="3" fill="#0284C7"/>
+  <text x="66" y="727" font-size="13.2" font-weight="800" fill="#0F172A">📡 平板出站：系统 WireGuard + bridge_stdio</text>
+  <text x="66" y="746" font-size="11.5" fill="#334155">• 唯一受控 MCP 出口 + 6 类分层故障脱敏诊断（零私钥堆栈）</text>
+  <text x="66" y="763" font-size="11.5" fill="#0369A1" font-weight="700">• 手机 5G 热点 / 异地外网漫游直连（实测工具往返 ~110–188ms）</text>
+
+  <!-- Arrow M1 <-> M2 -->
+  <line x1="432" y1="738" x2="560" y2="738" stroke="#0284C7" stroke-width="2.6" marker-start="url(#arr-sky)" marker-end="url(#arr-sky)"/>
+  <rect x="442" y="712" width="108" height="20" rx="10" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+  <text x="496" y="726" font-size="10.5" font-weight="800" fill="#0369A1" text-anchor="middle">UDP 加密隧道</text>
+
+  <!-- Node M2: Cloud Minimal-ACL WG Relay -->
+  <rect x="564" y="705" width="392" height="66" rx="10" fill="#FFFFFF" stroke="#2DD4BF" stroke-width="1.6"/>
+  <rect x="564" y="705" width="6" height="66" rx="3" fill="#0D9488"/>
+  <text x="582" y="727" font-size="13.2" font-weight="800" fill="#0F172A">☁️ 云端最小 ACL WireGuard 中转节点</text>
+  <text x="582" y="746" font-size="11.5" fill="#334155">• 仅按虚拟网段单 IP + 单端口定向转发 · <tspan font-weight="700" fill="#0F766E">Mac 零公网端口暴露</tspan></text>
+  <text x="582" y="763" font-size="11.5" fill="#334155">• 零业务解密能力（全程端到端 TLS 1.3 双向认证密文透传）</text>
+
+  <!-- Arrow M2 <-> M3 -->
+  <line x1="960" y1="738" x2="1088" y2="738" stroke="#0D9488" stroke-width="2.6" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+  <rect x="964" y="712" width="120" height="20" rx="10" fill="#CCFBF1" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="1024" y="726" font-size="10.5" font-weight="800" fill="#0F766E" text-anchor="middle">锁定配对平板源 IP</text>
+
+  <!-- Node M3: Mac Embedded Userspace WG + mTLS 1.3 -->
+  <rect x="1092" y="705" width="380" height="66" rx="10" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.6"/>
+  <rect x="1092" y="705" width="6" height="66" rx="3" fill="#4F46E5"/>
+  <text x="1110" y="727" font-size="13.2" font-weight="800" fill="#0F172A">🛡️ Mac 进程内 Userspace WG + mTLS 1.3</text>
+  <text x="1110" y="746" font-size="11.5" fill="#334155">• wireguard-go + gvisor/netstack（<tspan font-weight="700" fill="#3730A3">零改 macOS 系统路由/DNS</tspan>）</text>
+  <text x="1110" y="763" font-size="11.5" fill="#334155">• 双向证书指纹核验 → 分流 /mcp 受控接口与 /device 签名接口</text>
+
+  <!-- Vertical Entry Arrows from Middle Bridge into Mac Gateway -->
+  <line x1="760" y1="786" x2="760" y2="844" stroke="#0D9488" stroke-width="2.6" marker-end="url(#arr-teal)"/>
+  <rect x="662" y="794" width="196" height="20" rx="10" fill="#CCFBF1" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="760" y="808" font-size="10.6" font-weight="800" fill="#0F766E" text-anchor="middle">mTLS 已认证受控请求 (/mcp)</text>
+
+  <line x1="1282" y1="774" x2="1282" y2="844" stroke="#4F46E5" stroke-width="2.6" marker-end="url(#arr-indigo)"/>
+  <rect x="1178" y="794" width="208" height="20" rx="10" fill="#E0E7FF" stroke="#818CF8" stroke-width="1"/>
+  <text x="1282" y="808" font-size="10.6" font-weight="800" fill="#3730A3" text-anchor="middle">平板硬件生物签名审批 (/device)</text>
+
+  <!-- ==================== LOWER HALF: MAC YINGTIANBRIDGE GATEWAY ==================== -->
+  <rect x="28" y="826" width="1464" height="466" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#475569" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="48" y="815" width="504" height="22" rx="6" fill="#0F172A"/>
+  <text x="300" y="830" font-size="12" font-weight="700" fill="#F8FAFC" text-anchor="middle">💻 桌面高可信资产侧：Mac 玄戒连接器（YingtianBridge v1.1 · 零信任沙箱与评审网关）</text>
+
+  <!-- ZONE 4: CONTROL PLANE & POLICY ENGINE -->
+  <rect x="46" y="848" width="384" height="426" rx="14" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="64" y="873" font-size="15" font-weight="800" fill="#0F172A">④ 控制面与策略门禁</text>
+  <rect x="268" y="856" width="148" height="22" rx="6" fill="#E2E8F0"/>
+  <text x="342" y="871" font-size="11.2" font-weight="700" fill="#334155" text-anchor="middle">SwiftUI + Go 匿名管道</text>
+
+  <!-- Box 4A -->
+  <rect x="62" y="888" width="352" height="172" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" filter="url(#shadow)"/>
+  <rect x="62" y="888" width="6" height="172" rx="3" fill="#334155"/>
+  <text x="80" y="913" font-size="14" font-weight="800" fill="#0F172A">🎛️ SwiftUI 原生工作台 &amp; Keychain 加密</text>
+  <text x="80" y="936" font-size="12" fill="#334155">• 菜单栏一键启停远程访问，退出自动回退临时策略</text>
+  <text x="80" y="957" font-size="12" fill="#334155">• 逐项目、逐子目录显式白名单（禁绑主目录/嵌套目录）</text>
+  <text x="80" y="978" font-size="12" fill="#334155">• 策略与提案记录经 Keychain 主密钥 AES-GCM 加密</text>
+  <text x="80" y="999" font-size="12" fill="#334155">• 父子进程匿名 stdio 管道管控，<tspan font-weight="700">零本地 TCP 管理端口</tspan></text>
+  <rect x="76" y="1024" width="324" height="22" rx="6" fill="#DBEAFE"/>
+  <text x="238" y="1039" font-size="11" font-weight="800" fill="#1E40AF" text-anchor="middle">🔐 修改授权策略须经本机 Touch ID / 密码核验生效</text>
+
+  <!-- Arrow 4A -> 4B -->
+  <line x1="238" y1="1060" x2="238" y2="1088" stroke="#475569" stroke-width="2.4" marker-end="url(#arr-slate)"/>
+  <rect x="152" y="1065" width="172" height="18" rx="9" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="238" y="1078" font-size="10.6" font-weight="700" fill="#1E293B" text-anchor="middle">匿名管道下发已认证策略</text>
+
+  <!-- Box 4B -->
+  <rect x="62" y="1092" width="352" height="166" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" filter="url(#shadow)"/>
+  <rect x="62" y="1092" width="6" height="166" rx="3" fill="#475569"/>
+  <text x="80" y="1117" font-size="14" font-weight="800" fill="#0F172A">⚙️ 请求级动态鉴权与 4 模式门禁</text>
+  <text x="80" y="1140" font-size="12" fill="#334155">• 每次调用重验：自动选择 / 项目文件 / MCP / 独立分析</text>
+  <text x="80" y="1161" font-size="12" fill="#334155">• 硬黑名单：禁开放脚本 REPL、桌面控制与跨代理执行</text>
+  <text x="80" y="1182" font-size="12" fill="#334155">• 全链路凭据扫描：自动阻断私钥、连接串与 Token 外泄</text>
+  <rect x="76" y="1222" width="324" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="238" y="1237" font-size="10.9" font-weight="800" fill="#0F172A" text-anchor="middle">MCP 层无直接写盘、无改策略、无直接批准接口</text>
+
+  <!-- ARROWS ZONE 4 -> ZONE 5 -->
+  <path d="M 414 952 L 512 952" fill="none" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <rect x="425" y="925" width="80" height="20" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="465" y="939" font-size="10.5" font-weight="800" fill="#1D4ED8" text-anchor="middle">目录白名单</text>
+
+  <path d="M 414 1165 L 512 1165" fill="none" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arr-teal)"/>
+  <rect x="425" y="1138" width="80" height="20" rx="8" fill="#CCFBF1" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="465" y="1152" font-size="10.5" font-weight="800" fill="#0F766E" text-anchor="middle">工具参数锁</text>
+
+  <!-- ZONE 5: SANDBOXED ASSETS & READ-ONLY QUICK BINDINGS -->
+  <rect x="500" y="848" width="520" height="426" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.8"/>
+  <text x="518" y="873" font-size="15" font-weight="800" fill="#115E59">⑤ 受控代码沙箱与只读业务绑定</text>
+  <rect x="862" y="856" width="144" height="22" rx="6" fill="#CCFBF1"/>
+  <text x="934" y="871" font-size="11.2" font-weight="700" fill="#0F766E" text-anchor="middle">Go 核心数据面 (v1.1)</text>
+
+  <!-- Box 5A -->
+  <rect x="516" y="888" width="488" height="118" rx="10" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="516" y="888" width="6" height="118" rx="3" fill="#0D9488"/>
+  <text x="534" y="913" font-size="14" font-weight="800" fill="#0F172A">📂 A · 项目文件安全沙箱（防逃逸 + 5 万级大目录稳定分页）</text>
+  <text x="534" y="936" font-size="12" fill="#334155">• <tspan font-weight="700" fill="#0F766E">openat + O_NOFOLLOW + 目录 inode 锁定：</tspan>彻底免疫软硬链接穿透与路径回溯</text>
+  <text x="534" y="957" font-size="12" fill="#334155">• <tspan font-weight="700">Fstatat 轻量遍历：</tspan>支撑 50,000 项大目录确定性排序（草稿后置）+ offset 无损分页</text>
+  <text x="534" y="978" font-size="12" fill="#334155">• 单文件 2MiB 按行/字节分段读取 + Git 状态/Diff 凭据脱敏 + 局部 Patch 提案生成</text>
+
+  <!-- Box 5B -->
+  <rect x="516" y="1018" width="488" height="144" rx="10" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="516" y="1018" width="6" height="144" rx="3" fill="#0F766E"/>
+  <text x="534" y="1043" font-size="14" font-weight="800" fill="#0F172A">🔌 B · 零宿主凭据共享的三大「只读快捷绑定」</text>
+  <text x="534" y="1066" font-size="11.7" fill="#334155">1. <tspan font-weight="700" fill="#0F766E">岗位记忆直连：</tspan>Go 直连本机 Postgres 只读事务 + 分级脱敏 + 4文件指纹缓存</text>
+  <text x="534" y="1087" font-size="11.7" fill="#334155">2. <tspan font-weight="700" fill="#0369A1">IM 单群只读：</tspan>sandbox-exec 禁网禁写铁笼 + 单 talker 硬锁定 + 60s 热进程池</text>
+  <text x="534" y="1108" font-size="11.7" fill="#334155">3. <tspan font-weight="700" fill="#4338CA">企业 SCM 只读：</tspan>独立 OAuth PKCE 授权 + 内存热刷新 + 单轮 TLS Keep-Alive</text>
+  <text x="534" y="1146" font-size="11.2" font-weight="700" fill="#0F766E">★ 不复制桌面 Agent 登录态，不暴露上游写接口，不开放跨群聊天枚举</text>
+
+  <!-- Box 5C -->
+  <rect x="516" y="1174" width="488" height="84" rx="10" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.6" filter="url(#shadow)"/>
+  <rect x="516" y="1174" width="6" height="84" rx="3" fill="#14B8A6"/>
+  <text x="534" y="1199" font-size="14" font-weight="800" fill="#0F172A">🔬 C · 隔离上下文多文件独立分析引擎</text>
+  <text x="534" y="1221" font-size="12" fill="#334155">• 临时空 HOME 独立进程或无工具纯 API 请求（绝不续接桌面已有正式会话）</text>
+  <text x="534" y="1242" font-size="12" fill="#334155">• 支持附带至多 4 份已授权项目文件（总计 256KiB）联合研判架构与排查缺陷</text>
+
+  <!-- ARROWS ZONE 5 <-> ZONE 6 -->
+  <path d="M 1004 946 L 1102 946" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arr-amber)"/>
+  <rect x="1015" y="919" width="80" height="20" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="1055" y="933" font-size="10.5" font-weight="800" fill="#92400E" text-anchor="middle">变更转提案</text>
+
+  <path d="M 1106 1208 L 1008 1208" fill="none" stroke="#059669" stroke-width="2.6" marker-end="url(#arr-green)"/>
+  <rect x="1012" y="1181" width="86" height="20" rx="8" fill="#D1FAE5" stroke="#34D399" stroke-width="1"/>
+  <text x="1055" y="1195" font-size="10.5" font-weight="800" fill="#065F46" text-anchor="middle">CAS 原子落盘</text>
+
+  <!-- ZONE 6: INDEPENDENT REVIEW & BIOMETRIC APPROVAL -->
+  <rect x="1090" y="848" width="384" height="426" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.8"/>
+  <text x="1108" y="873" font-size="15" font-weight="800" fill="#9A3412">⑥ 独立评审与生物拍板</text>
+  <rect x="1346" y="856" width="114" height="22" rx="6" fill="#FFEDD5"/>
+  <text x="1403" y="871" font-size="11.2" font-weight="700" fill="#C2410C" text-anchor="middle">三权分立闭环</text>
+
+  <!-- Box 6A -->
+  <rect x="1106" y="888" width="352" height="108" rx="10" fill="#FFFFFF" stroke="#FB923C" stroke-width="1.6" filter="url(#shadow)"/>
+  <rect x="1106" y="888" width="6" height="108" rx="3" fill="#EA580C"/>
+  <text x="1124" y="913" font-size="14" font-weight="800" fill="#0F172A">📝 1. 变更提案队列（提案 ≠ 执行）</text>
+  <text x="1124" y="936" font-size="12" fill="#334155">• 平板仅能提交文件 Patch 或受控工具变更提案</text>
+  <text x="1124" y="957" font-size="12" fill="#334155">• 记录目标基线 SHA-256 与结构化 Diff</text>
+  <text x="1124" y="978" font-size="11.2" font-weight="700" fill="#C2410C">⚠ 任何补充讨论、修订或策略变更即作废旧批准</text>
+
+  <!-- Arrow 6A -> 6B -->
+  <line x1="1282" y1="996" x2="1282" y2="1019" stroke="#D97706" stroke-width="2.4" marker-end="url(#arr-amber)"/>
+
+  <!-- Box 6B -->
+  <rect x="1106" y="1022" width="352" height="106" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.6" filter="url(#shadow)"/>
+  <rect x="1106" y="1022" width="6" height="106" rx="3" fill="#D97706"/>
+  <text x="1124" y="1047" font-size="14" font-weight="800" fill="#0F172A">⚖️ 2. 独立模型多文件风险审查</text>
+  <text x="1124" y="1070" font-size="12" fill="#334155">• 隔离上下文的独立评审模型核对完整 Diff 与红线</text>
+  <text x="1124" y="1091" font-size="12" fill="#334155">• 结合最多 4 份关联文件输出风险意见，防自提自审</text>
+  <text x="1124" y="1112" font-size="11.2" font-weight="700" fill="#B45309">★ 执行 Agent 与评审 Agent 上下文物理隔离</text>
+
+  <!-- Arrow 6B -> 6C -->
+  <line x1="1282" y1="1128" x2="1282" y2="1151" stroke="#059669" stroke-width="2.4" marker-end="url(#arr-green)"/>
+
+  <!-- Box 6C -->
+  <rect x="1106" y="1154" width="352" height="104" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="1106" y="1154" width="6" height="104" rx="3" fill="#059669"/>
+  <text x="1124" y="1179" font-size="14" font-weight="800" fill="#064E3B">👆 3. 本人强生物拍板 → CAS 回读回执</text>
+  <text x="1124" y="1202" font-size="12" fill="#065F46">• Mac 本机 Touch ID，或平板 Keystore P-256 生物签名</text>
+  <text x="1124" y="1223" font-size="12" fill="#065F46">• 一次性令牌防重放 + 写入前比对基线 Hash (CAS)</text>
+  <text x="1124" y="1243" font-size="11.2" font-weight="800" fill="#047857">✓ openat 原子落盘后立即回读校验摘要并生成回执</text>
+
+  <!-- ==================== BOTTOM 4 VALUE CARDS ==================== -->
+  <text x="34" y="1321" font-size="16" font-weight="800" fill="#0F172A">🚀 为什么「端侧自进化平板 × 零信任桌面连接器」代表下一代个人 AI 基础设施？</text>
+
+  <!-- Card 1 -->
+  <rect x="28" y="1336" width="351" height="124" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="28" y="1336" width="351" height="5" rx="2.5" fill="#2563EB"/>
+  <text x="44" y="1364" font-size="14" font-weight="800" fill="#1E3A8A">1. 移动生态无死角 + 7×24h 免冻结在线</text>
+  <text x="44" y="1387" font-size="12.1" fill="#334155">原生驻留桌面 Agent 进不去的<tspan font-weight="700">移动超级 App、小程序与</tspan></text>
+  <text x="44" y="1406" font-size="12.1" fill="#334155"><tspan font-weight="700">即时通讯生态</tspan>；配合微光暗屏保活、5.5s 拟人解锁与破除</text>
+  <text x="44" y="1425" font-size="12.1" fill="#334155">Aurogon 后台断网自愈，合包随身也能全天候低功耗待命。</text>
+  <text x="44" y="1446" font-size="11.1" font-weight="700" fill="#2563EB">突破桌面边界：超大电池静默值守 + 移动原生应用直达</text>
+
+  <!-- Card 2 -->
+  <rect x="399" y="1336" width="351" height="124" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="399" y="1336" width="351" height="5" rx="2.5" fill="#7C3AED"/>
+  <text x="415" y="1364" font-size="14" font-weight="800" fill="#581C87">2. 3K 双屏真并发 + 现场写驱动自主破壁</text>
+  <text x="415" y="1387" font-size="12.1" fill="#334155">主屏正常刷剧开会，后台 <tspan font-weight="700">3K 虚拟屏</tspan>独立并发控 App 零抢</text>
+  <text x="415" y="1406" font-size="12.1" fill="#334155">焦点；遇到 OS 限制自己用本机 Clang/Java 现场编译出</text>
+  <text x="415" y="1425" font-size="12.1" fill="#334155"><tspan font-weight="700">kb_proxy 与 vd.jar</tspan> 热挂载，并自动归档永久技能手册。</text>
+  <text x="415" y="1446" font-size="11.1" font-weight="700" fill="#7C3AED">突破死板脚本：从“报错停摆”进化为“现场造器官的活系统”</text>
+
+  <!-- Card 3 -->
+  <rect x="770" y="1336" width="351" height="124" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="770" y="1336" width="351" height="5" rx="2.5" fill="#0D9488"/>
+  <text x="786" y="1364" font-size="14" font-weight="800" fill="#115E59">3. 5G 随身零信任直连桌面核心生产资料</text>
+  <text x="786" y="1387" font-size="12.1" fill="#334155">户外仅凭手机热点，百毫秒级安全联查 Mac 上的 <tspan font-weight="700">5 万级</tspan></text>
+  <text x="786" y="1406" font-size="12.1" fill="#334155"><tspan font-weight="700">代码仓、Postgres 岗位记忆、Seatbelt 单群聊天与 SCM</tspan></text>
+  <text x="786" y="1425" font-size="12.1" fill="#334155"><tspan font-weight="700">物料 BOM</tspan>；Mac 零公网监听、零系统路由篡改。</text>
+  <text x="786" y="1446" font-size="11.1" font-weight="700" fill="#0D9488">突破数据孤岛：内嵌 WG 隐身直连 + 只读沙箱零凭据泄露</text>
+
+  <!-- Card 4 -->
+  <rect x="1141" y="1336" width="351" height="124" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="1141" y="1336" width="351" height="5" rx="2.5" fill="#059669"/>
+  <text x="1157" y="1364" font-size="14" font-weight="800" fill="#064E3B">4. 提案、独立审查、生物拍板三权分立</text>
+  <text x="1157" y="1387" font-size="12.1" fill="#334155">平板端无任何直接写桌面权限，仅能发起代码 Patch 提案；</text>
+  <text x="1157" y="1406" font-size="12.1" fill="#334155">经桌面<tspan font-weight="700">隔离模型多文件审查</tspan>后，须由本人 <tspan font-weight="700">Touch ID 或平板</tspan></text>
+  <text x="1157" y="1425" font-size="12.1" fill="#334155"><tspan font-weight="700">硬件级 P-256 指纹签名</tspan>拍板，核对基线 CAS 原子落盘。</text>
+  <text x="1157" y="1446" font-size="11.1" font-weight="700" fill="#059669">突破安全焦虑：把高权限 AI 真正放进严肃工程生产闭环</text>
+</svg>

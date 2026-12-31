@@ -1,0 +1,15 @@
+{
+  "task": {
+    "id": "abc123",
+    "project": "lab_1",
+    "version": 3,
+    "scope": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "diff": "-old\n+新的内容\n",
+    "review": "允许，仅限此版本。",
+    "deadline": 1800000000,
+    "nonce": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "content": "新的内容\n",
+    "base": "01d09d19c2139a46aebfb577780d123d7396e97201bc7ead210a2ebff8239dee"
+  },
+  "payload": "YTB1|abc123|3|lab_1|ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff|b7be191af74fceca389c997de3aa0cbcf8ff14efc4c0a4f7b0049ad174678b46|a5d7cb248b0b944868f0e0656406a6e94108aa405425914699c4175e9653b357|1800000000|eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee|49a5f3c11624a24836badfdecbf2a12092b45300e9875ca09af4c4c800159d9f|f62d0d9555fe6a7613fdf1bbe3a007c629c88a2b991329d0d66009fba2b0bab4"
+}

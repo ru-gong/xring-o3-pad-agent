@@ -1,0 +1,4 @@
+export TMPDIR=/data/data/com.termux/files/usr/tmp
+termux-wake-lock 2>/dev/null || true
+pgrep -x sshd >/dev/null 2>&1 || sshd 2>/dev/null || true
+export ESBUILD_BINARY_PATH=/data/data/com.termux/files/usr/bin/esbuild

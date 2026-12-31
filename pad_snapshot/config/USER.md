@@ -1,0 +1,1 @@
+Remote-controls a Mac from this pad via 网易UU远程 (Android app, com.netease.uuremote) using the pad's physical keyboard. The Mac is also used standalone, so fixes must be made on the pad side, never in macOS settings (e.g. modifier-key remaps). Works on the go (移动办公): the pad switches Wi-Fi networks often, so LAN IPs are not stable.

@@ -1,0 +1,692 @@
+[
+  {
+    "description": "列出已开启的远程项目，返回项目 ID 和授权目录。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [],
+      "type": "object"
+    },
+    "name": "project_list"
+  },
+  {
+    "description": "查看单个项目权限。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project"
+      ],
+      "type": "object"
+    },
+    "name": "project_info"
+  },
+  {
+    "description": "A 浏览相对路径 path 下的一层目录，草稿后置。offset 从 0 起，limit 默认 200、最多 500 项。返回 total 和 nextOffset，limited 为 true 时按 nextOffset 翻页。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "limit": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "offset": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "path": {
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project"
+      ],
+      "type": "object"
+    },
+    "name": "project_tree"
+  },
+  {
+    "description": "A 读取文本和整文件 SHA-256。全文最多 128 KiB。分段可读 2 MiB 文件，offset 从第 0 行起，limit 默认 200、最多 400 行，每次最多 128 KiB。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "limit": {
+          "maximum": 400,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "offset": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "path": {
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project",
+        "path"
+      ],
+      "type": "object"
+    },
+    "name": "project_read"
+  },
+  {
+    "description": "A 在授权文本中查找字符串，草稿后搜。offset 为跳过的命中行数，limit 默认 100、最多 200 条。无 total，limited 为 true 时按 nextOffset 翻页，偏移不再增加时缩小范围。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "limit": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "offset": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "path": {
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "query": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project",
+        "query"
+      ],
+      "type": "object"
+    },
+    "name": "project_search"
+  },
+  {
+    "description": "A 查已跟踪文本相对索引的变化。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project"
+      ],
+      "type": "object"
+    },
+    "name": "project_git_status"
+  },
+  {
+    "description": "A 比较工作文件与 Git 暂存内容。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project",
+        "path"
+      ],
+      "type": "object"
+    },
+    "name": "project_diff"
+  },
+  {
+    "description": "列出本项目允许的服务、工具、模式和参数。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project"
+      ],
+      "type": "object"
+    },
+    "name": "capability_list"
+  },
+  {
+    "description": "B 调用本项目白名单只读工具。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "arguments": {
+          "type": "object"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "service": {
+          "type": "string"
+        },
+        "tool": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project",
+        "service",
+        "tool",
+        "arguments"
+      ],
+      "type": "object"
+    },
+    "name": "capability_query"
+  },
+  {
+    "description": "B 提交工具变更提案，必须独立评审与本人确认。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "arguments": {
+          "type": "object"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "requestId": {
+          "description": "为每项新任务生成唯一请求标识，断线重试须复用。",
+          "pattern": "^[a-zA-Z0-9_-]{8,64}$",
+          "type": "string"
+        },
+        "service": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "tool": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project",
+        "service",
+        "tool",
+        "arguments",
+        "requestId"
+      ],
+      "type": "object"
+    },
+    "name": "capability_propose"
+  },
+  {
+    "description": "查看本项目可用的临时分析能力。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project"
+      ],
+      "type": "object"
+    },
+    "name": "agent_list"
+  },
+  {
+    "description": "C 委托临时 Agent 分析问题和可选文件。path 与 paths 合并去重后最多 5 个相对路径，合计最多 256 KiB。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "paths": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "type": "array"
+        },
+        "project": {
+          "type": "string"
+        },
+        "requestId": {
+          "description": "为每项新任务生成唯一请求标识，断线重试须复用。",
+          "pattern": "^[a-zA-Z0-9_-]{8,64}$",
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project",
+        "text",
+        "requestId"
+      ],
+      "type": "object"
+    },
+    "name": "agent_analyze"
+  },
+  {
+    "description": "C 继续独立分析。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "project",
+        "id",
+        "version",
+        "text"
+      ],
+      "type": "object"
+    },
+    "name": "agent_continue"
+  },
+  {
+    "description": "A 提交单文件提案，完整新文本 content 和局部替换 patch 必须二选一。patch 用整文件 expectedBaseSha 核对版本，将唯一匹配的 oldText 替换为 newText。不会直接写入。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "content": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "patch": {
+          "additionalProperties": false,
+          "properties": {
+            "expectedBaseSha": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "newText": {
+              "type": "string"
+            },
+            "oldText": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "oldText",
+            "newText",
+            "expectedBaseSha"
+          ],
+          "type": "object"
+        },
+        "path": {
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "requestId": {
+          "description": "为每项新任务生成唯一请求标识，断线重试须复用。",
+          "pattern": "^[a-zA-Z0-9_-]{8,64}$",
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project",
+        "path",
+        "requestId"
+      ],
+      "type": "object"
+    },
+    "name": "proposal_create"
+  },
+  {
+    "description": "修订提案。text 是完整新文本或工具参数 JSON。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "project",
+        "id",
+        "version",
+        "text"
+      ],
+      "type": "object"
+    },
+    "name": "proposal_revise"
+  },
+  {
+    "description": "向独立评审员补充信息并重审。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "project",
+        "id",
+        "version",
+        "text"
+      ],
+      "type": "object"
+    },
+    "name": "review_discuss"
+  },
+  {
+    "description": "请求重新评审，不授予执行权限。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "project",
+        "id",
+        "version"
+      ],
+      "type": "object"
+    },
+    "name": "review_request"
+  },
+  {
+    "description": "查询本项目的近期任务摘要。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project"
+      ],
+      "type": "object"
+    },
+    "name": "task_list"
+  },
+  {
+    "description": "取得本项目任务、评审意见或分析结果。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "project",
+        "id"
+      ],
+      "type": "object"
+    },
+    "name": "task_status"
+  },
+  {
+    "description": "取消尚未执行的请求。",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "project",
+        "id",
+        "version"
+      ],
+      "type": "object"
+    },
+    "name": "task_cancel"
+  }
+]

@@ -1,0 +1,159 @@
+--- ChatPage.tsx.orig	2026-12-08 11:21:09.745689536 +0800
++++ ChatPage.tsx	2026-12-08 11:21:09.809689536 +0800
+@@ -129,6 +129,38 @@
+ export default function ChatPage({ isActive = true }: { isActive?: boolean }) {
+   const hostRef = useRef<HTMLDivElement | null>(null);
+   const termWrapRef = useRef<HTMLDivElement | null>(null);
++  const [padInput, setPadInput] = useState("");
++  const padComposingRef = useRef(false);
++  const padInputRef = useRef<HTMLTextAreaElement | null>(null);
++
++  const sendRawToPty = useCallback((payload: string) => {
++    const ws = wsRef.current;
++    if (!ws || ws.readyState !== WebSocket.OPEN) {
++      setBanner("终端尚未连接，请点击重连后再发送。");
++      return false;
++    }
++    ws.send(payload);
++    return true;
++  }, []);
++
++  const submitPadInput = useCallback(() => {
++    const raw = padInput.replace(/\r\n/g, "\n").trim();
++    if (!raw) {
++      sendRawToPty("\r");
++      return;
++    }
++    const payload = raw.includes("\n") ? `\x1b[200~${raw}\x1b[201~` : raw;
++    if (!sendRawToPty(payload)) return;
++    setPadInput("");
++    window.setTimeout(() => {
++      const s = wsRef.current;
++      if (s && s.readyState === WebSocket.OPEN) {
++        s.send("\r");
++      }
++    }, 80);
++    padInputRef.current?.focus();
++  }, [padInput, sendRawToPty]);
++
+   const termRef = useRef<Terminal | null>(null);
+   const fitRef = useRef<FitAddon | null>(null);
+   const wsRef = useRef<WebSocket | null>(null);
+@@ -822,7 +854,7 @@
+         e.stopPropagation();
+       }
+     };
+-    host.addEventListener("keydown", _imeCompositionGuard, true);
++    host.addEventListener("keydown", _imeCompositionGuard, false);
+ 
+     const textarea = term.textarea;
+     if (textarea) {
+@@ -1571,7 +1603,7 @@
+       wsRef.current?.close();
+       wsRef.current = null;
+       learnHandoff.onTransportTeardown();
+-      host.removeEventListener("keydown", _imeCompositionGuard, true);
++      host.removeEventListener("keydown", _imeCompositionGuard, false);
+       // Every reconnect rebuilds this terminal; the WebGL addon leaves its GL
+       // context alive on dispose, so a reconnect storm hits the browser's
+       // context cap and blanks the live terminal (#111909).
+@@ -1871,6 +1903,7 @@
+       )}
+ 
+       <div className="flex min-h-0 flex-1 flex-col gap-2 lg:flex-row lg:gap-3">
++        <div className="flex min-h-0 min-w-0 flex-1 flex-col gap-2">
+         <div
+           ref={termWrapRef}
+           className={cn(
+@@ -2001,6 +2034,91 @@
+           )}
+         </div>
+ 
++        <div
++          className="flex shrink-0 flex-col gap-1.5 rounded-lg border border-current/20 px-2.5 py-2"
++          style={{ backgroundColor: terminalBg, color: terminalFg }}
++        >
++          <div className="flex items-end gap-2">
++            <textarea
++              ref={padInputRef}
++              value={padInput}
++              rows={1}
++              onChange={(e) => setPadInput(e.target.value)}
++              onCompositionStart={() => {
++                padComposingRef.current = true;
++              }}
++              onCompositionEnd={() => {
++                padComposingRef.current = false;
++              }}
++              onKeyDown={(e) => {
++                if (e.keyCode === 229 || e.key === "Process") {
++                  e.stopPropagation();
++                  return;
++                }
++                if (
++                  e.key === "Enter" &&
++                  !e.shiftKey &&
++                  !e.nativeEvent.isComposing &&
++                  !padComposingRef.current
++                ) {
++                  e.preventDefault();
++                  submitPadInput();
++                }
++              }}
++              placeholder="在此输入中文或指令（Enter 发送，Shift+Enter 换行）…"
++              aria-label="中文对话输入框"
++              className="min-h-[38px] max-h-28 min-w-0 flex-1 resize-y rounded border border-current/25 bg-black/25 px-3 py-2 text-sm leading-snug outline-none focus:border-current/60"
++              style={{ color: terminalFg }}
++            />
++            <Button
++              size="sm"
++              onClick={submitPadInput}
++              aria-label="发送消息"
++              className="h-[38px] shrink-0 px-4"
++            >
++              发送
++            </Button>
++          </div>
++          <div className="flex flex-wrap items-center gap-1.5 text-xs opacity-80">
++            <button
++              type="button"
++              onClick={() => {
++                setPadInput((prev) => (prev ? `${prev} /pad-control ` : "/pad-control "));
++                padInputRef.current?.focus();
++              }}
++              className="rounded border border-current/25 px-2 py-0.5 hover:border-current/60"
++            >
++              /pad-control
++            </button>
++            <button
++              type="button"
++              onClick={() => sendRawToPty("\r")}
++              className="rounded border border-current/25 px-2 py-0.5 hover:border-current/60"
++            >
++              回车 ↵
++            </button>
++            <button
++              type="button"
++              onClick={() => sendRawToPty("\x1b")}
++              className="rounded border border-current/25 px-2 py-0.5 hover:border-current/60"
++            >
++              中断 Esc
++            </button>
++            <button
++              type="button"
++              onClick={() => {
++                if (sendRawToPty("/new")) {
++                  window.setTimeout(() => sendRawToPty("\r"), 80);
++                }
++              }}
++              className="rounded border border-current/25 px-2 py-0.5 hover:border-current/60"
++            >
++              新对话 /new
++            </button>
++          </div>
++        </div>
++        </div>
++
+         {!narrow && !chatPanelCollapsed && (
+           <div
+             id="chat-side-panel"
